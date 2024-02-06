@@ -32,22 +32,22 @@ pip install git+https://github.com/Bots-Avatar/ExplainitAll
 * QA (QA RAG сеттинг, методы описания интерпретаций с помощью LLM)
 
   * extractive_qa_sbert (Ретривел система ответов на вопрос)
-    * QABotsBase.py  [[Документация](https://github.com/Bots-Avatar/ExplainitAll/wiki/%D0%94%D0%BE%D0%BA%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D0%B0%D1%86%D0%B8%D1%8F-%D0%BA-%D1%84%D0%B0%D0%B9%D0%BB%D1%83-%22QABotsBase.py%22)]
-    * SVDBert.py   [[Документация](https://github.com/Bots-Avatar/ExplainitAll/wiki/%D0%94%D0%BE%D0%BA%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D0%B0%D1%86%D0%B8%D1%8F-%D0%BA-%D1%84%D0%B0%D0%B9%D0%BB%D1%83-%22SVDBert.py%22)]
+    * QABotsBase.py  [[Документация](https://github.com/Bots-Avatar/ExplainitAll/wiki/QABotsBase.py)]
+    * SVDBert.py   [[Документация](https://github.com/Bots-Avatar/ExplainitAll/wiki/SVDBert.py)]
    * interp_qa (RAG QA, адаптировано под задачу интерпретации)
-     * KNNWithGenerative.py [[Документация](https://github.com/Bots-Avatar/ExplainitAll/wiki/%D0%94%D0%BE%D0%BA%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D0%B0%D1%86%D0%B8%D1%8F-%D0%BA-%D1%84%D0%B0%D0%B9%D0%BB%D1%83-%22KNNWithGenerative.py%22)]
+     * KNNWithGenerative.py [[Документация](https://github.com/Bots-Avatar/ExplainitAll/wiki/KNNWithGenerative.py)]
 
 * gpt_like_interp (Интерпретатор GPT-подобных моделей)
 
-  * dl.py  [[Документация](https://github.com/Bots-Avatar/ExplainitAll/wiki/%D0%94%D0%BE%D0%BA%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D0%B0%D1%86%D0%B8%D1%8F-%D0%BA-%D1%84%D0%B0%D0%B9%D0%BB%D1%83-%22dl.py%22)]
-  * inseq_helpers.py  [[Документация](https://github.com/Bots-Avatar/ExplainitAll/wiki/%D0%94%D0%BE%D0%BA%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D0%B0%D1%86%D0%B8%D1%8F-%D0%BA-%D1%84%D0%B0%D0%B9%D0%BB%D1%83-%22inseq_helpers.py%22)]
-  * interp.py  [[Документация](https://github.com/Bots-Avatar/ExplainitAll/wiki/%D0%94%D0%BE%D0%BA%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D0%B0%D1%86%D0%B8%D1%8F-%D0%BA-%D1%84%D0%B0%D0%B9%D0%BB%D1%83-%22interp.py%22)]
-  * viz.py  [[Документация](https://github.com/Bots-Avatar/ExplainitAll/wiki/%D0%94%D0%BE%D0%BA%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D0%B0%D1%86%D0%B8%D1%8F-%D0%BA-%D1%84%D0%B0%D0%B9%D0%BB%D1%83-%22viz.py%22)]
+  * dl.py  [[Документация](https://github.com/Bots-Avatar/ExplainitAll/wiki/dl.py)]
+  * inseq_helpers.py  [[Документация](https://github.com/Bots-Avatar/ExplainitAll/wiki/inseq_helpers.py)]
+  * interp.py  [[Документация](https://github.com/Bots-Avatar/ExplainitAll/wiki/interp.py)]
+  * viz.py  [[Документация](https://github.com/Bots-Avatar/ExplainitAll/wiki/viz.py)]
 
 * GUI (Пользовательский интерфейс на Gradio)
 
-  * interface.py [[Документация](https://github.com/Bots-Avatar/ExplainitAll/wiki/%D0%94%D0%BE%D0%BA%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D0%B0%D1%86%D0%B8%D1%8F-%D0%BA-%D1%84%D0%B0%D0%B9%D0%BB%D1%83-%22interface.py%22)]
+  * interface.py [[Документация](https://github.com/Bots-Avatar/ExplainitAll/wiki/interface.py)]
 
-* clusters.py [[Документация](https://github.com/Bots-Avatar/ExplainitAll/wiki/%D0%94%D0%BE%D0%BA%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D0%B0%D1%86%D0%B8%D1%8F-%D0%BA-%D1%84%D0%B0%D0%B9%D0%BB%D1%83-%22clusters.py%22)]
-* nlp.py [[Документация](https://github.com/Bots-Avatar/ExplainitAll/wiki/%D0%94%D0%BE%D0%BA%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D0%B0%D1%86%D0%B8%D1%8F-%D0%BA-%D1%84%D0%B0%D0%B9%D0%BB%D1%83-%22nlp.py%22)]
-* stat_helpers.py [[Документация](https://github.com/Bots-Avatar/ExplainitAll/wiki/%D0%94%D0%BE%D0%BA%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D0%B0%D1%86%D0%B8%D1%8F-%D0%BA-%D1%84%D0%B0%D0%B9%D0%BB%D1%83-%22stat_helpers.py%22)]
+* clusters.py [[Документация](https://github.com/Bots-Avatar/ExplainitAll/wiki/clusters.py)]
+* nlp.py [[Документация](https://github.com/Bots-Avatar/ExplainitAll/wiki/nlp.py)]
+* stat_helpers.py [[Документация](https://github.com/Bots-Avatar/ExplainitAll/wiki/tat_helpers.py)]
