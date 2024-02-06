@@ -50,4 +50,4 @@ pip install git+https://github.com/Bots-Avatar/ExplainitAll
 
 * clusters.py [[Документация](https://github.com/Bots-Avatar/ExplainitAll/wiki/clusters.py)]
 * nlp.py [[Документация](https://github.com/Bots-Avatar/ExplainitAll/wiki/nlp.py)]
-* stat_helpers.py [[Документация](https://github.com/Bots-Avatar/ExplainitAll/wiki/tat_helpers.py)]
+* stat_helpers.py [[Документация](https://github.com/Bots-Avatar/ExplainitAll/wiki/stat_helpers.py)]
